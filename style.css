@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #fdf6f0, #e0f2fe);
+    color: #334155;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+/* intro */
+.intro {
+    font-size: 20px;
+    margin-top: 20px;
+    color:blue;
+}
+
+/* message */
+.message {
+    margin: 20px auto;
+    max-width: 400px;
+    background: rgba(255,255,255,0.6);
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+/* gallery */
+.gallery {
+    margin-top: 20px;
+}
+
+.card {
+    width: 90%;
+    max-width: 400px;
+    margin: 15px auto;
+    background: rgba(255,255,255,0.7);
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #475569;
+}
+
+/* buttons */
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+}
+
+.hug {
+    margin: 20px;
+}
